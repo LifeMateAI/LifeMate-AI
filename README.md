@@ -1,1 +1,1 @@
-# LifeMate-AI
+# LifeMate AI
